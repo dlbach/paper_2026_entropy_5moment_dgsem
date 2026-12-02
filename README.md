@@ -1,5 +1,5 @@
 
-The results were obtained using Julia v1.11.5 and [this version of Trixi.jl](https://github.com/amrueda/Trixi.jl/tree/987cdbb78924d1159dc14d2e6e78de4a31e94770) (release tag [mimetic_metrics_paper](https://github.com/amrueda/Trixi.jl/releases/tag/mimetic_metrics_paper)). When this reproducibility repository was last updated, the implementation of the mimetic metrics was not yet merged into the main [Trixi.jl](https://github.com/trixi-framework/Trixi.jl/) repository.
+The results were obtained using Julia v1.11.7 and [this version of Trixi.jl](https://github.com/dlbach/Trixi.jl/tree/061ff462c8f21a1f223787c4a4b451f6bb6d01a3). When this reproducibility repository was last updated, the implementation was not merged into the main [Trixi.jl](https://github.com/trixi-framework/Trixi.jl/) repository.
 
 ## Instructions
 
