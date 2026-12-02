@@ -29,12 +29,17 @@ To run the examples, follow the instructions:
 
 * To run the energy conservation test once, use:
   ```bash
-  julia +1.11.7 --project=. --threads=auto -e 'trixi_include(joinpath("..", "tests", "elixir_glm_multifluid_5moment_entropy_pseudo3d_ec.jl"), 7)'
+  julia +1.11.7 --project=. --threads=auto -e 'using Trixi; trixi_include(joinpath("..", "tests", "elixir_glm_multifluid_5moment_entropy_pseudo3d_ec.jl"))'
   ```
   The semi-discrete energy time derivatives will be found in out/analysis.dat.
   Since the initial data is random every time, it is not possible to reproduce the exact data in the paper, but it should all be zero within machine precision rounding errors.
 
 * To run the Orszag-Tang example, run:
   ```bash
-  julia +1.11.7 --project=. --threads=auto -e 'trixi_include(joinpath("..", "tests", "elixir_glm_multifluid_5moment_entropy_pseudo3d_orszag_tang.jl"), 7)'
+  julia +1.11.7 --project=. --threads=auto -e 'using Trixi; trixi_include(joinpath("..", "tests", "elixir_glm_multifluid_5moment_entropy_pseudo3d_orszag_tang.jl"))'
+  ```
+
+* To convert the data into vtu files to view in ParaView, run:
+  ```bash
+  julia +1.11.7 --project=. --threads=auto -e 'using Trixi2Vtk; trixi2vtk("out/solution_0*.h5", output_directory = "out")'
   ```
