@@ -24,7 +24,7 @@ To run the examples, follow the instructions:
   ```
 * To run the convergence test, use:
   ```bash
-  julia +1.11.7 --project=. --threads=auto -e 'convergence_test(joinpath("..", "tests", "elixir_glm_multifluid_5moment_entropy_pseudo3d_convergence.jl"), 7)'
+  julia +1.11.7 --project=. --threads=auto -e 'using Trixi; convergence_test(joinpath("..", "tests", "elixir_glm_multifluid_5moment_entropy_pseudo3d_convergence.jl"), 7)'
   ```
 
 * To run the energy conservation test once, use:
